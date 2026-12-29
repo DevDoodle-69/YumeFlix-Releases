@@ -1,0 +1,11 @@
+name: yumeflix
+description: "A polished Android phone streaming client for movies and series."
+publish_to: 'none'
+version: 3.5.7+3507
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
